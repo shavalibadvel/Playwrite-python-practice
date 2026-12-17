@@ -1,0 +1,20 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Playwright test artifacts & reports
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Python cache & environment files
+__pycache__/
+*.py[cod]
+.envvenv/
+.venv/
+test-results/
+playwright-report/
+__pycache__/
+*.py[cod]
