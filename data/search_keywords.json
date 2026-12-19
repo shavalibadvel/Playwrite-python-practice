@@ -1,0 +1,5 @@
+[
+  {"keyword": "pliers", "expect_results": true},
+  {"keyword": "hammer", "expect_results": true},
+  {"keyword": "zzz_nonexistent_xyz", "expect_results": false}
+]

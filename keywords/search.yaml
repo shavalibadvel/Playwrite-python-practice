@@ -1,0 +1,8 @@
+- keyword: open_home
+- keyword: search
+  params:
+    keyword: pliers
+- keyword: assert_search_text
+  params:
+    keyword: pliers
+- keyword: assert_products_visible
